@@ -1,6 +1,5 @@
 package be.skenteridis.app;
 
-import be.skenteridis.service.ExpenseService;
 import be.skenteridis.util.AppUtil;
 import be.skenteridis.util.InputUtil;
 
